@@ -1,5 +1,8 @@
 # win-back-reactivator — measurements (2026-11-12)
 
+Re-verified 2026-11-17: Klaviyo benchmarks (July 2026 compilation)
+stand; no newer benchmark published. Tests 46/46 green.
+
 ## Tests
 
 - Suite: `tests/test_win_back_reactivator.py`, 46 tests.
