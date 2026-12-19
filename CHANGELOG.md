@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.0 — data re-verified 2026-11-17 (no code change)
+
+- Klaviyo benchmarks (via conversion.studio) and the Eightx +
+  Klaviyo compilation (July 2026) stand; no newer benchmark
+  published since the build. The 3% / 5% / 10% scenario table is
+  unchanged.
+- Tests re-run 2026-11-17: 46/46 green. No version bump.
+
 ## 0.1.0 — 2026-11-12
 
 First release.
